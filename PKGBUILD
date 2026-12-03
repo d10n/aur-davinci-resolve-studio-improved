@@ -15,9 +15,9 @@
 
 _pkgname=resolve
 pkgname=davinci-resolve-studio
-pkgver=21.2
-pkgrel=3
-_downloadid='fff76b4e83b746cbbfaf743a4750261c'
+pkgver=21.2.1
+pkgrel=1
+_downloadid='17d8525146cd4ec882787510c5199859'
 pkgdesc='Professional A/V post-production software suite from Blackmagic Design. Studio edition, requires license key or license dongle.'
 arch=('x86_64')
 url="https://www.blackmagicdesign.com/support/family/davinci-resolve-and-fusion"
@@ -34,7 +34,7 @@ source=("DaVinci_Resolve_Studio_${pkgver}_Linux.zip::blackmagic://${_downloadid}
         "davinci-resolve.sysusers.conf"
         "davinci-resolve.tmpfiles.conf"
         "davinci-resolve.udev.rules")
-sha256sums=('6f90643d81c9db57f248d910ce1ec55247779f3e07123e719bafd84dec6c4a2d'
+sha256sums=('e2c35f53e9987f9d5271da7c1d10ab4a4ff3693ad3f2b44476dee7474465b795'
             'e8c11efae21434a912aa216d5ceb787fcec3074b3fef63ff410ab98175a48b3d'
             'c8682e990bc1e51454798baecc662166117c5336aef7570b7f96e62a632e9ff0'
             '6adeb6949cb3c2dc80252eed5dbf79510edfb35e431883da325eb04d59ad5ed5'
@@ -267,4 +267,3 @@ package() {
     "share/etc/udev/rules.d"/{99-BlackmagicDevices.rules,99-ResolveKeyboardHID.rules,99-DavinciPanel.rules}
   popd
 }
-
